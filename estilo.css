@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Estilo Caderno de Desenvolvimento: ficha de estudante com esmeralda como cor de apresentação CSS. -->
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<title>Tela CSS — Atividade</title>
+</head>
+<body class="profile-page css-theme">
+<header class="topbar">
+<a href="index.html">← Início</a>
+<a class="wordmark" href="index.html">&lt;/&gt; <span>caderno<span class="dot">.</span>dev</span></a>
+<a href="html.html">Ver tela HTML ↗</a>
+</header>
+
+<main class="profile-layout">
+<aside class="profile-sidebar">
+<div class="ficha-title"><span>FICHA DE ESTUDANTE</span><b>EDITÁVEL</b></div>
+<div class="photo-wrap">
+<img src="https://via.placeholder.com/150" onerror="this.onerror=null;this.src='https://placehold.co/150x150/F7F1E6/173B5C?text=Foto';" alt="Foto de perfil ilustrativa" />
+<small>FOTO / 150 PX</small>
+</div>
+<p class="field-code">perfil.nome</p>
+<h1>Jonas de Oliveira</h1>
+<p class="student-role">ESTUDANTE DE DESENVOLVIMENTO WEB</p>
+<p class="description">Em formação para criar experiências digitais acessíveis, organizadas e com atenção aos detalhes.</p>
+<address>
+<a href="tel:+550000000000"><b>TELEFONE</b>(49) 99999-9999</a>
+<a href="mailto:seu.email@exemplo.com"><b>jonas.oliveira@email.com
+</a>
+</address>
+<p class="sidebar-note">// Preencha esta ficha com seus dados antes da entrega.</p>
+</aside>
+
+<article class="profile-content">
+<section class="profile-hero">
+<p><span class="language-label">CSS</span> Estilo e apresentação</p>
+<h2>A mesma estrutura, agora com intenção visual.</h2>
+<p>CSS controla cores, tipografia, espaçamentos e adaptações para diferentes tamanhos de tela, sem duplicar o conteúdo.</p>
+<div class="tag-list"><span>.perfil</span><span>@media</span></div>
+</section>
+
+<section class="concept"><b>// Estilo em camadas</b><p>As regras de estilo definem a aparência dos elementos e permitem que uma mesma estrutura HTML tenha diferentes apresentações.</p></section>
+
+<section class="detail-section">
+<span class="line-number">01</span>
+<div>
+<p class="section-code">dados.formacao</p>
+<h2>Cursos e formações</h2>
+<div class="card-grid">
+<article class="info-card"><b>EM ANDAMENTO</b><h3>Fundamentos de HTML e CSS</h3><p>Estudo prático de estrutura, semântica, seletores, cores e layouts responsivos.</p></article>
+<article class="info-card"><b>FORMAÇÃO</b><h3>Ensino Médio / Curso Técnico em eletricidade</h3><p>Inclua aqui sua escolaridade, instituição de ensino e ano de conclusão ou previsão.</p></article>
+</div>
+</div>
+</section>
+
+<section class="detail-section">
+<span class="line-number">02</span>
+<div>
+<p class="section-code">dados.experiencia</p>
+<h2>Experiências e trabalhos</h2>
+<article class="experience"><b>2026</b><div><h3>Projeto: página de perfil profissional</h3><p>Criação de uma interface com informações pessoais, cursos, experiências e canais de contato.</p></div></article>
+<article class="experience"><b>PRÓXIMO</b><div><h3>Adicione sua experiência</h3><p>Descreva um estágio, trabalho voluntário, projeto pessoal ou atividade desenvolvida durante o curso.</p></div></article>
+</div>
+</section>
+</article>
+</main>
+
+<footer class="site-footer">HTML organiza. CSS apresenta. — Tela CSS</footer>
+</body>
+</html>
